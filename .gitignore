@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# macOS
+.DS_Store
+
+# Local run output (regenerate with --write-demo-fixtures / --out)
+reports/
+f1_fixtures/
+hil/

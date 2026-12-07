@@ -1,0 +1,116 @@
+{
+  "schema": "f1.npu.regression.v1",
+  "tool": "f1_npu_regression",
+  "verdict": "PASS",
+  "head_hash": "7afb2b53361c615aabb53f90535a17e54e86259f31bac8749e956211d097eb5a",
+  "chain": [
+    {
+      "step": 0,
+      "prev_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+      "state_hash": "2274f70a559b9bf1597dc05135cd0d0ec73ae95d33b68b92ab3417315187592b",
+      "payload": {
+        "kind": "meta",
+        "schema": "f1.npu.regression.v1",
+        "tool": "f1_npu_regression",
+        "tool_version": "2.1.0",
+        "generated_utc": "2026-12-07T09:01:36Z",
+        "python": "3.12.16",
+        "machine": "x86_64"
+      }
+    },
+    {
+      "step": 1,
+      "prev_hash": "2274f70a559b9bf1597dc05135cd0d0ec73ae95d33b68b92ab3417315187592b",
+      "state_hash": "903e866fd61186575fb22285ed6c3ff4154d7b3aaf63ff43e6c6de25d5e3e0d1",
+      "payload": {
+        "kind": "inference_regression",
+        "evidence_scope": "cpu_baseline",
+        "model": {
+          "filename": "mobilenet_v1_1.0_224_quant.tflite",
+          "sha256": "ecc3a67c47c5a609ec35f6a58a7d97532834e43df4cb7d3f1204a8164b7d20dd",
+          "inputs": [
+            {
+              "index": 88,
+              "name": "input",
+              "shape": [
+                1,
+                224,
+                224,
+                3
+              ],
+              "dtype": "uint8",
+              "scale": 0.0078125,
+              "zero_point": 128
+            }
+          ],
+          "outputs": [
+            {
+              "index": 87,
+              "name": "MobilenetV1/Predictions/Reshape_1",
+              "shape": [
+                1,
+                1001
+              ],
+              "dtype": "uint8",
+              "scale": 0.00390625,
+              "zero_point": 0
+            }
+          ]
+        },
+        "fixtures": {
+          "generator": "shake256-f1-quantized-v1",
+          "seed": 20261207,
+          "input_sha256_by_case": [
+            [
+              "f2f423f3742dd4a465d1999c3da7ee7d6ff3505f64fad122d23f733648958515"
+            ],
+            [
+              "49471aea423e0951784ac6355fc08b6ef2a2b41cf00dfdc98cb86ccb051d4618"
+            ],
+            [
+              "cc9556a8e213067c1e77d300d10e24fdc0eec39f0cf2fd332159626b9550748a"
+            ]
+          ]
+        },
+        "environment": {
+          "board": null,
+          "kernel": "6.18.64",
+          "runtime": {
+            "package": "ai_edge_litert",
+            "version": "2.4.1",
+            "numpy": "2.3.5"
+          }
+        },
+        "parameters": {
+          "warmup_per_backend": 3,
+          "runs_per_case": 10,
+          "cases": 3,
+          "threads": 1
+        },
+        "delegate_evidence": null,
+        "timing": {
+          "cpu": {
+            "samples": 30,
+            "min_ms": 19.263683,
+            "median_ms": 22.984064,
+            "p95_ms": 37.933242
+          }
+        },
+        "correctness": {
+          "status": "not_run"
+        }
+      }
+    },
+    {
+      "step": 2,
+      "prev_hash": "903e866fd61186575fb22285ed6c3ff4154d7b3aaf63ff43e6c6de25d5e3e0d1",
+      "state_hash": "7afb2b53361c615aabb53f90535a17e54e86259f31bac8749e956211d097eb5a",
+      "payload": {
+        "kind": "summary",
+        "verdict": "PASS",
+        "evidence_scope": "cpu_baseline",
+        "comparison_status": "not_run"
+      }
+    }
+  ]
+}

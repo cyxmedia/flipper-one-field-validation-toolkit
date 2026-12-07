@@ -1,0 +1,55 @@
+{
+  "schema": "f1.npu.regression.v1",
+  "tool": "f1_npu_regression",
+  "verdict": "PASS",
+  "head_hash": "2f329b0265183d73b9638cf48f53dc0db7e50146dee68e529da68c74de51c42d",
+  "chain": [
+    {
+      "step": 0,
+      "prev_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+      "state_hash": "b78e263e225bb47504bb594f0a6f1bccd60b9b070b2e4755403683c757ee453d",
+      "payload": {
+        "kind": "meta",
+        "schema": "f1.npu.regression.v1",
+        "tool": "f1_npu_regression",
+        "tool_version": "2.1.0",
+        "generated_utc": "2026-12-07T09:00:00Z",
+        "python": "3.12.16",
+        "machine": "x86_64"
+      }
+    },
+    {
+      "step": 1,
+      "prev_hash": "b78e263e225bb47504bb594f0a6f1bccd60b9b070b2e4755403683c757ee453d",
+      "state_hash": "7e438d9c382727222adcacb85084b3ae3f4adc212aa306f83cc5abc430cdcdb4",
+      "payload": {
+        "kind": "inference_regression",
+        "evidence_scope": "synthetic_demo",
+        "timing": null,
+        "delegate_evidence": null,
+        "correctness": {
+          "status": "match",
+          "tolerance_lsb": 1,
+          "outputs": [
+            {
+              "elements_compared": 3,
+              "elements_outside_tolerance": 0,
+              "max_error_lsb": 1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "step": 2,
+      "prev_hash": "7e438d9c382727222adcacb85084b3ae3f4adc212aa306f83cc5abc430cdcdb4",
+      "state_hash": "2f329b0265183d73b9638cf48f53dc0db7e50146dee68e529da68c74de51c42d",
+      "payload": {
+        "kind": "summary",
+        "verdict": "PASS",
+        "evidence_scope": "synthetic_demo",
+        "comparison_status": "match"
+      }
+    }
+  ]
+}
