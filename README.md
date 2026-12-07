@@ -1,5 +1,7 @@
 # Flipper One Field Validation Toolkit
 
+**English** · [Español](README.es.md)
+
 Four standard-library diagnostic tools and an optional inference regression tool for **Flipper One** — Rockchip RK3576 (ARM64, 6 TOPS NPU), dual Gigabit Ethernet (`eth0` / `eth1`, RTL8211F-CG), and the RP2350B co-processor (dual Cortex-M33 + dual Hazard3 RISC-V @ 150 MHz) — with hardware-free demos and SHA-256 hash-chained reports.
 
 | Tool | Answers the question | Grounded in | Spec & field playbooks |
@@ -121,7 +123,8 @@ Editing any payload value, relinking a step, or changing the top-level verdict m
 
 ```text
 LICENSE                                      MIT
-README.md
+README.md                                    English
+README.es.md                                 Español
 docs/
   flipper_one_testing_harness_spec.md        /proc/net isolation + TRNG health (SP 800-90B)
   flipper_one_l2_isolation_bridge_spec.md    ghost L2 tap, fail-closed leak-guard, cgroups v2
